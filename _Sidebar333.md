@@ -1,5 +1,5 @@
 ### HOME:
-* [HOME](https://github.com/ec200000/WSEP212-18B/wiki/Home)
+* [HOME](https://github.com/arigad/rep2/wiki/11111)
 ### WHITE CLASS MODEL:
 * [WHITE CLASS MODEL](https://github.com/ec200000/WSEP212-18B/wiki/WHITE-CLASS-MODEL-V1)
 ### SYSTEM ARCHITECTURE:

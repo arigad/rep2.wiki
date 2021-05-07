@@ -12,5 +12,5 @@
 * [STATE CHARTS](https://github.com/ec200000/WSEP212-18B/wiki/STATE-CHARTS-V1)
 ### CONSTRAINTS CORRECTNESS:
 * [CONSTRAINTS CORRECTNESS](https://github.com/ec200000/WSEP212-18B/wiki/CONSTRAINTS-CORRECTNESS-V1)
-### GLOSSARY:
-* [GLOSSARY](https://github.com/ec200000/WSEP212-18B/wiki/GLOSSARY)
+### UI:
+* [UI](https://github.com/arigad/rep2/wiki/999)
